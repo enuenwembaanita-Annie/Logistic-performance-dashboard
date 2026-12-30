@@ -46,18 +46,20 @@ A 7-page interactive Power BI dashboard delivering operational insights across f
 ---
 
 ## 💡 Key Findings
-- 2022 was the strongest year, 2022 Q3 was the single best performing quarter at $22.21M across the entire 3-year period
-- Most customers are significantly below their annual revenue potential — indicating under-utilization of existing accounts
-- Only 76.67% of the fleet is active — 15 trucks are under maintenance and 13 are inactive
-- DOT Violations lead all safety incident types at 39 — posing the highest regulatory and compliance risk
-- Texas leads all states in claim amounts at $268K followed by Tennessee at $228K
+- The best quarter was Q3 2022 at $22.21M. Q1 is usually the weakest quarter of the year.
+- Fuel is the biggest cost at $91.83M, about 35 cents of every revenue dollar. Maintenance is much smaller at $5.73M.
+- The two best routes are Philadelphia to Seattle ($10.1M) and Charlotte to Portland ($10.0M). First Group is the biggest customer at $9.1M.
+- Trucks are out of service the most in October, which is also one of the busiest months.Also, Only 92 of 120 trucks are working. 15 are being repaired and 13 are not in use.
+- There were 170 safety incidents. The most common is DOT violations (39), and about 4 in 10 (37.65%) could have been avoided.
 
 ## ✅ Recommendations
-- Capitalize on Q2 and Q3 momentum by ensuring maximum fleet availability and driver capacity during those quarters
-- Develop a structured account growth plan for customers significantly below their annual revenue
-- Review the 28 inactive trucks — decommission or repair them to improve fleet availability
-- Introduce mandatory DOT compliance training to reduce the 39 violations 
-- Deploy driver monitoring technology in Texas and Tennessee to reduce at-fault incidents in high-claim states
+- Run offers or extra sales effort in January to March, when business is slowest. Have enough trucks and drivers ready in Q2,Q3 and Q4 the stronger quarters.
+- Do routine servicing in quiet months like February, so trucks are available in October. Also, Repair or retire the 28 trucks that are not working.
+- Train drivers on road rules and safety checks to cut avoidable incidents.
+- Fit dashcams in Texas and Tennessee to reduce incidents and claims.
+- Work with facilities in Indiana and California to shorten waiting times.
+- Grow sales with current customers who are far below their yearly potential.
+
 
 ## Tools Used
 - Power BI Desktop
